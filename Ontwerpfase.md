@@ -16,3 +16,12 @@ Ook is er een filter systeem te zien.
 |:--:| 
 |*Github Stars Idea*|
 
+
+
+| <img src=" |
+|:--:| 
+|*Github Stars Idea*|
+
+| <img src="https://user-images.githubusercontent.com/64197688/219489748-82e2823c-a5ce-43ef-af9d-d5bdeed8d5eb.jpg" width="400"> | https://user-images.githubusercontent.com/64197688/219489748-82e2823c-a5ce-43ef-af9d-d5bdeed8d5eb.jpg" width="400"> |
+|:--:|:--:|
+|*HiFi Mobile*| *HiFi Desktop* |
