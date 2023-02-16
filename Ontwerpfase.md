@@ -1,4 +1,4 @@
-# Ontwerpen
+# Ontwerpen 
 Tijdens het ontwerpen ben ik tot een paar ideeën gekomen. Hieronder weergegeven.
 
 ## Lofi Schetsen
