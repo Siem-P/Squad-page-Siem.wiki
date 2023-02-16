@@ -17,11 +17,6 @@ Ook is er een filter systeem te zien.
 |*Github Stars Idea*|
 
 
-
-| <img src=" |
-|:--:| 
-|*Github Stars Idea*|
-
-| <img src="https://user-images.githubusercontent.com/64197688/219489748-82e2823c-a5ce-43ef-af9d-d5bdeed8d5eb.jpg" width="400"> | https://user-images.githubusercontent.com/64197688/219489748-82e2823c-a5ce-43ef-af9d-d5bdeed8d5eb.jpg" width="400"> |
+| <img src="https://user-images.githubusercontent.com/64197688/219496916-a1b18aa6-6c28-4353-bcea-fbdc75aa5d3f.png" width="400"> | <img src="https://user-images.githubusercontent.com/64197688/219497059-3b8ae577-95bf-448d-b771-75cb28fdb8de.png" width="400"> |
 |:--:|:--:|
-|*HiFi Mobile*| *HiFi Desktop* |
+|*HiFi Desktop*| *HiFi Mobile* |
