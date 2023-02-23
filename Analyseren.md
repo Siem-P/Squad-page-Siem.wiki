@@ -25,7 +25,9 @@ Om deze Api in te vullen moest ik eerst mijn eigen ID zien te vinden tussen alle
 
 <img width="567" alt="schermfoto van who-is-api van FDND" src="https://user-images.githubusercontent.com/64197688/220874861-ed3eea0b-438a-463a-8830-c49052f3f85b.png">
 
+Bij het Api gedeelte zit natuurlijk documentatie, deze is erg handig bij het toepassen van meerdere methodes op de Api. Zie link onderaan de pagina.
 
 
 ## Bronnen
 * [WhoIsApi](https://whois.fdnd.nl/admin)
+* [Api Docs](https://whois.fdnd.nl/docs)
