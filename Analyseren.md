@@ -15,3 +15,17 @@ Je leert met een team een overzichtpagina te ontwerpen en bouwen op basis van ee
 *  Je hebt comments in je Node-code waarmee de code is uitgelegd
 *  Je hebt comments in de EJS bestanden waarmee een loop of andere Control Flow is uitgelegd
 *  Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+
+
+## Voorbereiding
+
+Voorafgaand aan de opdracht hebben we de 'whoisAPI' ingevuld met persoonlijke data. Deze kunnen wij later gebruiken voor het aanvullen van onze profile-card & squad-page. Hier wordt een overzichtspagina ontworpen waar het mogelijk is om op bepaalde dingen te filteren.
+
+Om deze Api in te vullen moest ik eerst mijn eigen ID zien te vinden tussen alle records. Nadat ik deze had gevonden kon ik die plakken
+
+<img width="567" alt="schermfoto van who-is-api van FDND" src="https://user-images.githubusercontent.com/64197688/220874861-ed3eea0b-438a-463a-8830-c49052f3f85b.png">
+
+
+
+## Bronnen
+* [WhoIsApi](https://whois.fdnd.nl/admin)
