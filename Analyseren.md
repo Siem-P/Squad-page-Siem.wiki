@@ -19,14 +19,24 @@ Je leert met een team een overzichtpagina te ontwerpen en bouwen op basis van ee
 
 ## Voorbereiding
 
+### Invullen API
+
 Voorafgaand aan de opdracht hebben we de 'whoisAPI' ingevuld met persoonlijke data. Deze kunnen wij later gebruiken voor het aanvullen van onze profile-card & squad-page. Hier wordt een overzichtspagina ontworpen waar het mogelijk is om op bepaalde dingen te filteren.
 
 Om deze Api in te vullen moest ik eerst mijn eigen ID zien te vinden tussen alle records. Nadat ik deze had gevonden kon ik die plakken
 
 <img width="567" alt="schermfoto van who-is-api van FDND" src="https://user-images.githubusercontent.com/64197688/220874861-ed3eea0b-438a-463a-8830-c49052f3f85b.png">
 
-Bij het Api gedeelte zit natuurlijk documentatie, deze is erg handig bij het toepassen van meerdere methodes op de Api. Zie link onderaan de pagina.
+### API documentatie
 
+Bij het API gedeelte zit natuurlijk documentatie, deze is erg handig bij het toepassen van meerdere methodes op de Api. Zie link onderaan de pagina.
+
+### Project board
+
+Voor het plannen er op orde stellen van taken die gebeuren moeten, heb ik een project board opgezet.
+Hierin heb ik onder andere de Definitions of Done heb geplaatst. Belangrijke Issues voor mijn project en andere backlog items.
+
+# [Project Board](https://github.com/users/Siem-P/projects/2/views/1)
 
 ## Bronnen
 * [WhoIsApi](https://whois.fdnd.nl/admin)
