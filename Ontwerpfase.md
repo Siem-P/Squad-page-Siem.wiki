@@ -20,3 +20,8 @@ Ook is er een filter systeem te zien.
 | <img src="https://user-images.githubusercontent.com/64197688/219496916-a1b18aa6-6c28-4353-bcea-fbdc75aa5d3f.png" width="400"> | <img src="https://user-images.githubusercontent.com/64197688/219497059-3b8ae577-95bf-448d-b771-75cb28fdb8de.png" width="400"> |
 |:--:|:--:|
 |*HiFi Desktop*| *HiFi Mobile* |
+
+
+## Gezamenlijke squadpage
+
+Woensdag in week 3 hebben we een nieuwe opdracht gekregen. Wij moeten nu gezamenlijk een squad page maken. Via GitHub stars gaan we loten wie zijn website het beste gebruikt kan worden. Daarna zullen we samen opnieuw gaan analyseren en Issues aanmaken om te bepalen welke dingen er nog moeten gebeuren.
