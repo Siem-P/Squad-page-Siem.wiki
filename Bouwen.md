@@ -9,4 +9,6 @@ Eerst heb ik de repository geforked en de mappenstructuur aangepast. Dit was nie
 
 ## Node
 
+Door een ```npm install``` te doen op de repository download ik de benodigde bestanden.
+
 
