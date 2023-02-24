@@ -22,6 +22,4 @@ Ook is er een filter systeem te zien.
 |*HiFi Desktop*| *HiFi Mobile* |
 
 
-## Gezamenlijke squadpage
 
-Woensdag in week 3 hebben we een nieuwe opdracht gekregen. Wij moeten nu gezamenlijk een squad page maken. Via GitHub stars gaan we loten wie zijn website het beste gebruikt kan worden. Daarna zullen we samen opnieuw gaan analyseren en Issues aanmaken om te bepalen welke dingen er nog moeten gebeuren.
