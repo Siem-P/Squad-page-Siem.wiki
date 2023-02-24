@@ -36,6 +36,10 @@ Bij het API gedeelte zit natuurlijk documentatie, deze is erg handig bij het toe
 Voor het plannen er op orde stellen van taken die gebeuren moeten, heb ik een project board opgezet.
 Hierin heb ik onder andere de Definitions of Done heb geplaatst. Belangrijke Issues voor mijn project en andere backlog items.
 
+## Gezamenlijke squadpage
+
+Woensdag in week 3 hebben we een nieuwe opdracht gekregen. Wij moeten nu gezamenlijk een squad page maken. Via GitHub stars gaan we loten wie zijn website het beste gebruikt kan worden. Daarna zullen we samen opnieuw gaan analyseren en Issues aanmaken om te bepalen welke dingen er nog moeten gebeuren.
+
 * [Project Board](https://github.com/users/Siem-P/projects/2/views/1)
 
 ## Bronnen
